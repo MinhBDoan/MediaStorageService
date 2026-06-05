@@ -32,7 +32,10 @@ app.get('/media/:id', (req, res) => {
         });
     }
 
-    res.json(media);
+    res.json({
+        message: 'Media retrieved successfully',
+        media: media
+    });
 });
 
 // DELETE media reference
